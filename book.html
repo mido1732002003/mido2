@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Course textbook details at Al-Aboud University">
+  <title>Book Details - Al-Aboud University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header class="header">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container">
+        <div class="nav-brand">
+          <a href="index.html" aria-label="Al-Aboud University Home">
+            <span class="logo">AU</span>
+            <span class="brand-name">Al-Aboud University</span>
+          </a>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="faculties.html">Faculties</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <div class="container">
+        <ol id="breadcrumb-list">
+          <!-- Dynamically populated -->
+        </ol>
+      </div>
+    </nav>
+
+    <!-- Book Details -->
+    <section class="book-details">
+      <div class="container">
+        <div class="book-content">
+          <div class="book-cover">
+            <img id="book-cover-image" src="" alt="Book cover">
+          </div>
+          <div class="book-info">
+            <h1 id="book-title">Book Title</h1>
+            <div class="book-meta">
+              <p><strong>Course:</strong> <span id="course-name"></span></p>
+              <p><strong>Year:</strong> <span id="year-name"></span></p>
+              <p><strong>Major:</strong> <span id="major-name"></span></p>
+              <p><strong>Faculty:</strong> <span id="faculty-name"></span></p>
+            </div>
+            <div class="book-description">
+              <h2>About This Textbook</h2>
+              <p id="book-description">This comprehensive textbook provides students with a thorough understanding of the subject matter. It includes detailed explanations, practical examples, and exercises designed to reinforce learning. The content is structured to support both classroom instruction and self-study.</p>
+            </div>
+            <div class="book-actions">
+              <button class="btn btn-primary">Download Syllabus</button>
+              <button class="btn btn-secondary">View Resources</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Al-Aboud University</h3>
+          <p>Excellence in Education Since 1950</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="Instagram">📷</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="faculties.html">Faculties</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p>123 University Avenue<br>
+          Education City, EC 12345<br>
+          Phone: +1 (555) 123-4567<br>
+          Email: info@alabouduniversity.edu</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Al-Aboud University. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

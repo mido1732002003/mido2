@@ -1,0 +1,234 @@
+al-aboud-university/
+│
+├── index.html
+├── faculties.html
+├── majors.html
+├── years.html
+├── courses.html
+├── book.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── images/
+    ├── placeholder.jpg
+    │
+    ├── faculty-images/
+    │   ├── medicine.jpg
+    │   ├── engineering.jpg
+    │   ├── pharmacy.jpg
+    │   ├── ai.jpg
+    │   └── compsci.jpg
+    │
+    ├── medicine/
+    │   ├── anatomy.jpg
+    │   ├── physiology.jpg
+    │   ├── ethics.jpg
+    │   ├── biochem.jpg
+    │   ├── pathology.jpg
+    │   ├── pharmacology.jpg
+    │   ├── microbiology.jpg
+    │   ├── clinical.jpg
+    │   ├── internal.jpg
+    │   ├── surgery.jpg
+    │   ├── pediatrics.jpg
+    │   ├── obstetrics.jpg
+    │   ├── psychiatry.jpg
+    │   ├── dermatology.jpg
+    │   ├── radiology.jpg
+    │   ├── emergency.jpg
+    │   ├── rotations.jpg
+    │   ├── research.jpg
+    │   ├── law.jpg
+    │   ├── internship.jpg
+    │   ├── dental-anatomy.jpg
+    │   ├── oral-bio.jpg
+    │   ├── dental-materials.jpg
+    │   ├── preventive.jpg
+    │   ├── restorative.jpg
+    │   ├── endo.jpg
+    │   ├── perio.jpg
+    │   ├── prostho.jpg
+    │   ├── oral-surgery.jpg
+    │   ├── ortho.jpg
+    │   ├── pedo.jpg
+    │   ├── oral-path.jpg
+    │   ├── clinical-dental.jpg
+    │   ├── dental-radio.jpg
+    │   ├── practice.jpg
+    │   ├── advanced.jpg
+    │   ├── clinical2.jpg
+    │   ├── dental-research.jpg
+    │   ├── community.jpg
+    │   └── board.jpg
+    │
+    ├── engineering/
+    │   ├── programming.jpg
+    │   ├── digital.jpg
+    │   ├── calculus.jpg
+    │   ├── physics.jpg
+    │   ├── data-structures.jpg
+    │   ├── architecture.jpg
+    │   ├── os.jpg
+    │   ├── database.jpg
+    │   ├── software-eng.jpg
+    │   ├── networks.jpg
+    │   ├── web-dev.jpg
+    │   ├── embedded.jpg
+    │   ├── ai-book.jpg
+    │   ├── ml.jpg
+    │   ├── security.jpg
+    │   ├── cloud.jpg
+    │   ├── capstone.jpg
+    │   ├── advanced-tech.jpg
+    │   ├── ethics-eng.jpg
+    │   ├── training.jpg
+    │   ├── drawing.jpg
+    │   ├── statics.jpg
+    │   ├── materials.jpg
+    │   ├── surveying.jpg
+    │   ├── structural.jpg
+    │   ├── fluid.jpg
+    │   ├── soil.jpg
+    │   ├── transport.jpg
+    │   ├── concrete.jpg
+    │   ├── steel.jpg
+    │   ├── environmental.jpg
+    │   ├── construction.jpg
+    │   ├── advanced-struct.jpg
+    │   ├── foundation.jpg
+    │   ├── bridge.jpg
+    │   ├── earthquake.jpg
+    │   ├── design-project.jpg
+    │   ├── sustainability.jpg
+    │   ├── practice-civil.jpg
+    │   ├── field.jpg
+    │   ├── circuits.jpg
+    │   ├── electronics.jpg
+    │   ├── electromagnetics.jpg
+    │   ├── cpp.jpg
+    │   ├── digital-sys.jpg
+    │   ├── signals.jpg
+    │   ├── power.jpg
+    │   ├── control.jpg
+    │   ├── micro.jpg
+    │   ├── comm.jpg
+    │   ├── power-elec.jpg
+    │   ├── instrumentation.jpg
+    │   ├── renewable.jpg
+    │   ├── smart-grid.jpg
+    │   ├── robotics.jpg
+    │   ├── iot.jpg
+    │   ├── senior-design.jpg
+    │   ├── power-quality.jpg
+    │   ├── standards.jpg
+    │   └── internship-ee.jpg
+    │
+    ├── pharmacy/
+    │   ├── pharm-chem.jpg
+    │   ├── pharm1.jpg
+    │   ├── anatomy-pharm.jpg
+    │   ├── pharm-practice.jpg
+    │   ├── pharm2.jpg
+    │   ├── pharmaceutics.jpg
+    │   ├── pharmacognosy.jpg
+    │   ├── biochem-pharm.jpg
+    │   ├── clinical-pharm.jpg
+    │   ├── pharmacotherapy.jpg
+    │   ├── hospital-pharm.jpg
+    │   ├── interactions.jpg
+    │   ├── therapeutics.jpg
+    │   ├── pharm-mgmt.jpg
+    │   ├── pharm-research.jpg
+    │   ├── rotations-pharm.jpg
+    │   ├── advanced-pharm.jpg
+    │   ├── pharm-law.jpg
+    │   ├── specialty.jpg
+    │   └── board-pharm.jpg
+    │
+    ├── ai/
+    │   ├── python.jpg
+    │   ├── linear.jpg
+    │   ├── stats.jpg
+    │   ├── ai-intro.jpg
+    │   ├── ml-algo.jpg
+    │   ├── deep.jpg
+    │   ├── data-science.jpg
+    │   ├── vision.jpg
+    │   ├── nlp.jpg
+    │   ├── rl.jpg
+    │   ├── ai-ethics.jpg
+    │   ├── big-data.jpg
+    │   ├── advanced-ai.jpg
+    │   ├── ai-health.jpg
+    │   ├── ai-robotics.jpg
+    │   ├── ai-research.jpg
+    │   ├── ai-project.jpg
+    │   ├── ai-business.jpg
+    │   ├── future-ai.jpg
+    │   ├── ai-industry.jpg
+    │   ├── prog-data.jpg
+    │   ├── math-data.jpg
+    │   ├── db-data.jpg
+    │   ├── viz.jpg
+    │   ├── stat-analysis.jpg
+    │   ├── mining.jpg
+    │   ├── ml-data.jpg
+    │   ├── warehouse.jpg
+    │   ├── big-analytics.jpg
+    │   ├── predictive.jpg
+    │   ├── text.jpg
+    │   ├── cloud-analytics.jpg
+    │   ├── advanced-analytics.jpg
+    │   ├── bi.jpg
+    │   ├── governance.jpg
+    │   ├── industry-data.jpg
+    │   ├── ds-capstone.jpg
+    │   ├── data-ethics.jpg
+    │   ├── emerging-data.jpg
+    │   └── prof-data.jpg
+    │
+    └── compsci/
+        ├── java.jpg
+        ├── web-basics.jpg
+        ├── discrete.jpg
+        ├── fundamentals.jpg
+        ├── oop.jpg
+        ├── algorithms.jpg
+        ├── architecture-sw.jpg
+        ├── db-design.jpg
+        ├── agile.jpg
+        ├── mobile.jpg
+        ├── testing.jpg
+        ├── devops.jpg
+        ├── cloud-dev.jpg
+        ├── microservices.jpg
+        ├── security-eng.jpg
+        ├── team.jpg
+        ├── enterprise.jpg
+        ├── sw-mgmt.jpg
+        ├── innovation.jpg
+        ├── internship-sw.jpg
+        ├── sec-fundamentals.jpg
+        ├── net-basics.jpg
+        ├── linux.jpg
+        ├── crypto1.jpg
+        ├── net-security.jpg
+        ├── web-security.jpg
+        ├── malware.jpg
+        ├── forensics.jpg
+        ├── ethical.jpg
+        ├── cloud-sec.jpg
+        ├── mobile-sec.jpg
+        ├── incident.jpg
+        ├── advanced-threats.jpg
+        ├── sec-architecture.jpg
+        ├── compliance.jpg
+        ├── redteam.jpg
+        ├── sec-research.jpg
+        ├── cyber-warfare.jpg
+        ├── leadership.jpg
+        └── ctf.jpg
